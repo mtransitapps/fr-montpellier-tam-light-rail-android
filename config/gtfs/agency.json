@@ -3,7 +3,7 @@
     "extended_target_route_type_id": "900",
     "extended_target_route_type_id_comment": "Tram service (Streetcar)",
     "default_color": "6D4092",
-    "default_color_comment": "VIOLET (from old website CSS - color of M in TAM logo)",
+    "default_color_comment": "VIOLET (from old website CSS - color of M in TaM logo)",
     "default_color_enabled": true,
     "default_strings_cleaner_enabled": true,
     "service_id_cleanup_regex": "(^H0926-|-Dimanche|-Semaine|-Samedi|-0+|SN)",
