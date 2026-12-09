@@ -1,9 +1,20 @@
 {
     "default_route_id_enabled": true,
     "use_route_short_name_for_route_id": true,
+    "route_short_name_to_route_id_configs": [
+        {
+            "route_short_name": "Amigo",
+            "route_id": 1139715
+        }
+    ],
     "default_route_long_name_enabled": true,
     "direction_finder_enabled": true,
+    "allow_non_descriptive_head_signs_until": {
+        "23": "20271207"
+    },
+    "direction_id_use_other_trips_with_same_headsign": true,
     "trip_headsign_remove_via": true,
     "trip_headsign_cleaners": [],
+    "use_stop_code_for_stop_id": true,
     "stop_name_cleaners": []
 }
