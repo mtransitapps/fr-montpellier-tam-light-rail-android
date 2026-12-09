@@ -10,15 +10,15 @@
     "default_route_long_name_enabled": true,
     "direction_finder_enabled": true,
     "allow_non_descriptive_head_signs_until": {
-        "23": "20271207"
+        "4": "20271208"
     },
     "direction_id_use_other_trips_with_same_headsign": true,
     "trip_headsign_remove_via": true,
     "trip_headsign_cleaners": [
         {
-            "regex": "(Garcia Lorca ([A-Z]))",
+            "regex": "((Garcia Lorca|Gare Saint-Roch) ([A-Z]))",
             "ignore_case": true,
-            "replacement": "$2: Garcia Lorca",
+            "replacement": "$3: $2",
             "comment": "'Garcia Lorca X' -> 'X: Garcia Lorca'"
         }
     ],
